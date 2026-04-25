@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber King - Men's Salon</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-content">
+            <i class="fas fa-cut loader-icon"></i>
+            <div class="loader-text">Barber King</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor Effect -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-cut"></i>
+                <span>Barber King</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#guide" class="nav-link">Face Guide</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-crown"></i>
+                <span>Premium Since 2010</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">The Royal</span>
+                <span class="title-line gold">Cut Experience</span>
+            </h1>
+            <p class="hero-subtitle">Where Precision Meets Style</p>
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn btn-primary">
+                    <span>View Services</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#location" class="btn btn-outline">
+                    <span>Find Us</span>
+                    <i class="fas fa-map-marker-alt"></i>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat" data-target="15000">
+                    <span class="stat-number">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat" data-target="50">
+                    <span class="stat-number">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Hair Styles</span>
+                </div>
+                <div class="stat" data-target="14">
+                    <span class="stat-number">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="scroll-text">Scroll Down</div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <p class="section-desc">Expert grooming tailored to your unique style</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Precision Haircuts</h3>
+                    <p>From classic to modern styles, precision cutting for every face type with expert consultation</p>
+                    <div class="service-hover">
+                        <span>Starting 200 PKR</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Beard Styling</h3>
+                    <p>Professional beard shaping, trimming and maintenance with hot towel treatment</p>
+                    <div class="service-hover">
+                        <span>Starting 150 PKR</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Hot Towel Shave</h3>
+                    <p>Traditional straight razor shave with premium hot towel treatment and aftercare</p>
+                    <div class="service-hover">
+                        <span>Starting 500 PKR</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Hair Treatment</h3>
+                    <p>Scalp treatment, hair spa, nourishment therapies and dandruff solutions</p>
+                    <div class="service-hover">
+                        <span>Starting 800 PKR</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Section -->
+    <div class="marquee">
+        <div class="marquee-content">
+            <span>✦ Premium Cuts</span>
+            <span>✦ Expert Stylists</span>
+            <span>✦ Hot Towel Shave</span>
+            <span>✦ Beard Grooming</span>
+            <span>✦ Hair Spa</span>
+            <span>✦ Face Treatment</span>
+            <span>✦ Premium Cuts</span>
+            <span>✦ Expert Stylists</span>
+            <span>✦ Hot Towel Shave</span>
+            <span>✦ Beard Grooming</span>
+            <span>✦ Hair Spa</span>
+            <span>✦ Face Treatment</span>
+        </div>
+    </div>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Pricing</span>
+                <h2 class="section-title">Our Price List</h2>
+                <p class="section-desc">Quality grooming at affordable prices</p>
+            </div>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-container reveal">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th-large"></i> All
+                </button>
+                <button class="filter-btn" data-filter="haircut">
+                    <i class="fas fa-cut"></i> Haircuts
+                </button>
+                <button class="filter-btn" data-filter="beard">
+                    <i class="fas fa-user-tie"></i> Beard
+                </button>
+                <button class="filter-btn" data-filter="combo">
+                    <i class="fas fa-star"></i> Combos
+                </button>
+            </div>
+
+            <!-- Price Range Filter -->
+            <div class="price-filter reveal">
+                <div class="price-label">
+                    <span>Filter by Price</span>
+                    <span class="price-display">Max: <strong id="priceValue">1000 PKR</strong></span>
+                </div>
+                <div class="range-wrapper">
+                    <input type="range" id="priceRange" min="150" max="1000" value="1000" step="50">
+                    <div class="range-track"></div>
+                </div>
+                <div class="price-tags">
+                    <span>150</span>
+                    <span>500</span>
+                    <span>1000</span>
+                </div>
+            </div>
+
+            <!-- Haircut Cards -->
+            <div class="pricing-grid" id="pricingGrid">
+                <!-- Haircuts -->
+                <div class="price-card reveal" data-category="haircut" data-price="200">
+                    <div class="card-badge">Popular</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=400&h=300&fit=crop" alt="Buzz Cut">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Buzz Cut</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>Oval, Round</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Ultra-short uniform cut. Low maintenance, clean and sharp look for busy professionals.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 15 min</span>
+                            <span><i class="fas fa-check"></i> Easy care</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price-old">300 PKR</span>
+                                <span class="price">200 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                        <div class="combo-suggestion">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <strong>Perfect Combo:</strong>
+                                <span>Buzz Cut + Full Beard = 350 PKR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="haircut" data-price="350">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400&h=300&fit=crop" alt="Crew Cut">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Crew Cut</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>Oval, Square</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Short sides with slightly longer top. Classic military style with modern twist.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 20 min</span>
+                            <span><i class="fas fa-check"></i> Classic</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price">350 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                        <div class="combo-suggestion">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <strong>Perfect Combo:</strong>
+                                <span>Crew Cut + Stubble = 500 PKR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="haircut" data-price="500">
+                    <div class="card-badge hot">Trending</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=400&h=300&fit=crop" alt="Undercut">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Undercut</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>Oval, Long</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Shaved sides with long top. Modern, edgy look for fashion-forward gentlemen.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 30 min</span>
+                            <span><i class="fas fa-check"></i> Stylish</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price">500 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                        <div class="combo-suggestion">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <strong>Perfect Combo:</strong>
+                                <span>Undercut + Van Dyke = 700 PKR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="haircut" data-price="750">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=400&h=300&fit=crop" alt="Pompadour">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Pompadour</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>Round, Square</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Voluminous top with slicked-back style. Retro elegance meets modern sophistication.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 40 min</span>
+                            <span><i class="fas fa-check"></i> Premium</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price">750 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                        <div class="combo-suggestion">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <strong>Perfect Combo:</strong>
+                                <span>Pompadour + Handlebar = 1000 PKR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="haircut" data-price="1000">
+                    <div class="card-badge premium">Premium</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1593702295094-aea82f4b85df?w=400&h=300&fit=crop" alt="Designer Fade">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Designer Fade</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>All Types</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Custom fade with hair tattoo/design. Ultimate style statement for trendsetters.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 50 min</span>
+                            <span><i class="fas fa-check"></i> Artistic</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price">1000 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                        <div class="combo-suggestion">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <strong>Perfect Combo:</strong>
+                                <span>Designer + Full Grooming = 1200 PKR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beard Services -->
+                <div class="price-card reveal" data-category="beard" data-price="150">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=400&h=300&fit=crop" alt="Beard Trim">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Beard Trim</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>All Types</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Basic beard trimming and shaping. Clean edges and neat appearance.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 10 min</span>
+                            <span><i class="fas fa-check"></i> Quick</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price">150 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="beard" data-price="300">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400&h=300&fit=crop" alt="Beard Styling">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Beard Styling</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>Square, Oval</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Professional beard shaping with premium product application and styling.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 20 min</span>
+                            <span><i class="fas fa-check"></i> Styled</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price">300 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="beard" data-price="500">
+                    <div class="card-badge hot">Hot</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=400&h=300&fit=crop" alt="Hot Towel Shave">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Hot Towel Shave</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>All Types</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Traditional straight razor shave with aromatic hot towel treatment.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 30 min</span>
+                            <span><i class="fas fa-check"></i> Luxury</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price-old">600 PKR</span>
+                                <span class="price">500 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="beard" data-price="800">
+                    <div class="card-badge premium">VIP</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1599351431613-18ef1fdd27e1?w=400&h=300&fit=crop" alt="Full Beard Grooming">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Full Beard Grooming</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-user"></i>
+                                <span>Oval, Round</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Complete beard transformation with wash, trim, style and conditioning.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 45 min</span>
+                            <span><i class="fas fa-check"></i> Complete</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price">800 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Combos -->
+                <div class="price-card reveal" data-category="combo" data-price="400">
+                    <div class="card-badge">Save 50</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1634302086887-13b5281d03b0?w=400&h=300&fit=crop" alt="Basic Combo">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Basic Combo</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-star"></i>
+                                <span>Best Value</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Haircut + Beard Trim. Essential grooming package for everyday sharpness.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 30 min</span>
+                            <span><i class="fas fa-check"></i> Essential</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price-old">450 PKR</span>
+                                <span class="price">400 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="combo" data-price="600">
+                    <div class="card-badge hot">Popular</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?w=400&h=300&fit=crop" alt="Premium Combo">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Premium Combo</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-star"></i>
+                                <span>Most Popular</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Haircut + Beard Styling + Face Wash. Complete refresh package.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 45 min</span>
+                            <span><i class="fas fa-check"></i> Refresh</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price-old">700 PKR</span>
+                                <span class="price">600 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="price-card reveal" data-category="combo" data-price="900">
+                    <div class="card-badge premium">Royal</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=400&h=300&fit=crop" alt="Royal Combo">
+                        <div class="card-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-eye"></i>
+                                <span>View Details</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Royal Combo</h3>
+                            <div class="face-badge">
+                                <i class="fas fa-crown"></i>
+                                <span>Luxury</span>
+                            </div>
+                        </div>
+                        <p class="card-desc">Haircut + Hot Towel Shave + Hair Spa. The ultimate grooming experience.</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-check"></i> 60 min</span>
+                            <span><i class="fas fa-check"></i> Ultimate</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-wrapper">
+                                <span class="price-old">1100 PKR</span>
+                                <span class="price">900 PKR</span>
+                            </div>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Best haircut I've ever had! The undercut they gave me perfectly suits my face shape. Highly recommended!"</p>
+                    <div class="client">
+                        <div class="client-avatar">AH</div>
+                        <div class="client-info">
+                            <h4>Ali Hassan</h4>
+                            <span>Regular Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The hot towel shave is an experience! So relaxing and the results are amazing. Worth every rupee."</p>
+                    <div class="client">
+                        <div class="client-avatar">UK</div>
+                        <div class="client-info">
+                            <h4>Usman Khan</h4>
+                            <span>VIP Member</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Royal Combo is the best deal! 60 minutes of pure luxury. My wife says I look 10 years younger!"</p>
+                    <div class="client">
+                        <div class="client-avatar">BA</div>
+                        <div class="client-info">
+                            <h4>Bilal Ahmed</h4>
+                            <span>First Visit</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Face Type Guide Section -->
+    <section id="guide" class="guide">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Expert Advice</span>
+                <h2 class="section-title">Find Your Perfect Style</h2>
+                <p class="section-desc">Match your haircut to your face shape for the best look</p>
+            </div>
+            <div class="guide-grid">
+                <div class="guide-card reveal">
+                    <div class="guide-number">01</div>
+                    <div class="face-shape">Oval Face</div>
+                    <div class="shape-icon">
+                        <i class="fas fa-egg"></i>
+                    </div>
+                    <p class="guide-text">Lucky you! Almost any style works perfectly. Try Pompadour, Undercut, or Crew Cut with confidence.</p>
+                    <div class="recommended">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Most Versatile</span>
+                    </div>
+                    <div class="guide-examples">
+                        <span>Pompadour</span>
+                        <span>Undercut</span>
+                        <span>Crew Cut</span>
+                    </div>
+                </div>
+                <div class="guide-card reveal">
+                    <div class="guide-number">02</div>
+                    <div class="face-shape">Round Face</div>
+                    <div class="shape-icon">
+                        <i class="fas fa-circle"></i>
+                    </div>
+                    <p class="guide-text">Add height with Pompadour or Quiff. Avoid buzz cuts. Keep sides short to elongate face.</p>
+                    <div class="recommended">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Pompadour, Undercut</span>
+                    </div>
+                    <div class="guide-examples">
+                        <span>Pompadour</span>
+                        <span>Undercut</span>
+                        <span>Quiff</span>
+                    </div>
+                </div>
+                <div class="guide-card reveal">
+                    <div class="guide-number">03</div>
+                    <div class="face-shape">Square Face</div>
+                    <div class="shape-icon">
+                        <i class="fas fa-square"></i>
+                    </div>
+                    <p class="guide-text">Strong jaw? Show it off! Crew Cut or textured top works best. Beard suits perfectly.</p>
+                    <div class="recommended">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Crew Cut, Fade</span>
+                    </div>
+                    <div class="guide-examples">
+                        <span>Crew Cut</span>
+                        <span>Fade</span>
+                        <span>Textured Top</span>
+                    </div>
+                </div>
+                <div class="guide-card reveal">
+                    <div class="guide-number">04</div>
+                    <div class="face-shape">Long Face</div>
+                    <div class="shape-icon">
+                        <i class="fas fa-arrows-alt-v"></i>
+                    </div>
+                    <p class="guide-text">Avoid too much height. Try side-swept styles or medium length on top with volume on sides.</p>
+                    <div class="recommended">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Side Part, Medium</span>
+                    </div>
+                    <div class="guide-examples">
+                        <span>Side Part</span>
+                        <span>Medium Length</span>
+                        <span>Fringe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Visit Us</span>
+                <h2 class="section-title">Our Location</h2>
+                <p class="section-desc">Come experience premium grooming at our salon</p>
+            </div>
+            <div class="location-content reveal">
+                <div class="location-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Address</h3>
+                            <p>Main Market, Block C<br>Gulberg III, Lahore, Pakistan</p>
+                            <a href="#" class="info-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Opening Hours</h3>
+                            <p><strong>Mon - Sat:</strong> 10:00 AM - 10:00 PM</p>
+                            <p><strong>Sunday:</strong> 12:00 PM - 8:00 PM</p>
+                            <span class="status open"><i class="fas fa-circle"></i> Open Now</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Contact Us</h3>
+                            <p><a href="tel:+923001234567">+92 300 1234567</a></p>
+                            <p><a href="mailto:info@barberking.pk">info@barberking.pk</a></p>
+                            <div class="social-row">
+                                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-wrapper">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.123456789!2d74.3487!3d31.5204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDMxJzEzLjQiTiA3NMKwMjAnNTUuMyJF!5e0!3m2!1sen!2s!4v1234567890" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <div class="map-overlay">
+                        <div class="map-badge">
+                            <i class="fas fa-cut"></i>
+                            <span>Barber King</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2>Ready for a New Look?</h2>
+                <p>Book your appointment today and get 20% off on your first visit!</p>
+                <div class="cta-buttons">
+                    <a href="tel:+923001234567" class="btn btn-primary btn-large">
+                        <i class="fas fa-phone"></i>
+                        <span>Call Now</span>
+                    </a>
+                    <a href="https://wa.me/923001234567" class="btn btn-outline btn-large">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-cut"></i>
+                        <span>Barber King</span>
+                    </div>
+                    <p>Premium men's grooming destination since 2010. Where style meets precision and every cut is a masterpiece.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#pricing"><i class="fas fa-chevron-right"></i> Pricing</a></li>
+                        <li><a href="#guide"><i class="fas fa-chevron-right"></i> Face Guide</a></li>
+                        <li><a href="#location"><i class="fas fa-chevron-right"></i> Location</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Haircuts</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Beard Styling</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Hot Towel Shave</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Hair Treatment</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Combo Packages</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and grooming tips!</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> 2024 Barber King. All rights reserved. | Crafted with <i class="fas fa-heart"></i> for gentlemen</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
